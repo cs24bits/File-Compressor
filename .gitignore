@@ -1,0 +1,11 @@
+# Ignore the compiled executable
+huffman.exe
+
+# Ignore temporary binary files generated during tests
+compressed.bin
+redundant.bin
+code.bincode.txt
+
+# Ignore redundant text files and outputs that can be re-generated
+redundant.txt
+restored.txt
